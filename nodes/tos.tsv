@@ -8,8 +8,8 @@ tos	4	北京	移动	tos-bj-cm-v4.ibsgss.uk	120.255.0.180	443	tos-cn-beijing.volc
 tos	4	上海	电信	tos-sh-ct-v4.ibsgss.uk	49.71.97.104	443	tos-cn-shanghai.volces.com	bak.tos-sh-ct-v4.ibsgss.uk	49.71.97.105	443	49.71.97.105
 tos	4	上海	电信	bak.tos-sh-ct-v4.ibsgss.uk	49.71.97.105	443	tos-cn-shanghai.volces.com	bak2.tos-sh-ct-v4.ibsgss.uk	180.97.50.1	443	180.97.50.1
 tos	4	上海	电信	bak2.tos-sh-ct-v4.ibsgss.uk	180.97.50.1	443	tos-cn-shanghai.volces.com				
-tos	4	上海	联通	tos-sh-cu-v4.ibsgss.uk	122.97.126.101	443	tos-cn-shanghai.volces.com	bak.tos-sh-cu-v4.ibsgss.uk	122.97.126.106	443	122.97.126.106
-tos	4	上海	联通	bak.tos-sh-cu-v4.ibsgss.uk	122.97.126.106	443	tos-cn-shanghai.volces.com	bak2.tos-sh-cu-v4.ibsgss.uk	116.147.21.1	443	116.147.21.1
+tos	4	上海	联通	tos-sh-cu-v4.ibsgss.uk	122.97.126.106	443	tos-cn-shanghai.volces.com	bak.tos-sh-cu-v4.ibsgss.uk	122.97.126.101	443	122.97.126.101
+tos	4	上海	联通	bak.tos-sh-cu-v4.ibsgss.uk	122.97.126.101	443	tos-cn-shanghai.volces.com	bak2.tos-sh-cu-v4.ibsgss.uk	116.147.21.1	443	116.147.21.1
 tos	4	上海	联通	bak2.tos-sh-cu-v4.ibsgss.uk	116.147.21.1	443	tos-cn-shanghai.volces.com				
 tos	4	上海	移动	tos-sh-cm-v4.ibsgss.uk	36.150.251.100	443	tos-cn-shanghai.volces.com	bak.tos-sh-cm-v4.ibsgss.uk	36.150.251.10	443	36.150.251.10
 tos	4	上海	移动	bak.tos-sh-cm-v4.ibsgss.uk	36.150.251.10	443	tos-cn-shanghai.volces.com	bak2.tos-sh-cm-v4.ibsgss.uk	36.151.164.131	443	36.151.164.131
